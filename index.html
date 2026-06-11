@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TypeScript Masterclass | Guía Interactiva y Práctica</title>
+  <meta name="description"
+    content="Una guía interactiva y animada para aprender TypeScript desde cero, con simulador de compilador, trivia interactiva y diseño Bootstrap premium.">
+
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css">
+  <!-- Prism.js Dark Theme -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-okaidia.min.css" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="solucion1.html">Ejercicio 1</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="solucion2.html">Ejercicio 2</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="solucion3.html">Ejercicio 3</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="solucion4.html">Ejercicio 4</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="solucion5.html">Ejercicio 5</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="solucion6.html">Ejercicio 6</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="solucion7.html">Ejercicio 7</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="solucion8.html">Ejercicio 8</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="solucion9.html">Ejercicio 9</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="solucion10.html">Ejercicio 10</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="container py-5">
+    <div class="row">
+      <main class="col-lg-9 col-12 px-lg-4">
+        <!-- HERO SECTION -->
+        <section class="hero-section text-center text-lg-start p-4 p-md-5 animate__animated animate__fadeIn">
+          <div class="row align-items-center">
+            <div class="col-lg-8">
+              <h1 class="hero-title mb-3">Guía Definitiva de TypeScript</h1>
+              <p class="lead text-secondary mb-4" style="font-size: 1.1rem;">
+                Aprende conceptos fundamentales y avanzados de TypeScript a través de explicaciones claras, códigos
+                interactivos que muestran la compilación en tiempo real y una trivia interactiva.
+              </p>
+            </div>
+          </div>
+        </section>
+        <br>
+
+        <!-- ==================== CATEGORÍA: INTRODUCCIÓN Y CONFIGURACIÓN ==================== -->
+        <section id="cat-intro" class="mb-5 category-section">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <h2 class="mb-0 text-light border-bottom border-primary border-3 pb-2">1. Introducción y Configuración</h2>
+          </div>
+
+          <!-- PREGUNTA 1 -->
+          <article class="glass-card question-card p-4" id="q1">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Qué es TypeScript?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>
+                <strong>TypeScript</strong> es un lenguaje de programación de código abierto desarrollado y mantenido
+                por
+                <strong>Microsoft</strong>. Es un <strong>superconjunto estricto de JavaScript</strong> (superseteo), lo
+                que
+                significa que cualquier código escrito en JavaScript puro es perfectamente válido en TypeScript.
+              </p>
+              <p>
+                La diferencia fundamental radica en que TypeScript añade <strong>tipado estático opcional</strong> y
+                características avanzadas basadas en estándares de ECMAScript. Puesto que los navegadores web no
+                entienden
+                TypeScript, el código se <em>compila/transpila</em> a JavaScript estándar para que pueda ejecutarse en
+                cualquier navegador, servidor (Node.js) o entorno.
+              </p>
+            </div>
+          </article>
+
+          <!-- PREGUNTA 2 -->
+          <article class="glass-card question-card p-4" id="q2">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Qué ventajas ofrece TypeScript frente a JavaScript puro?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>TypeScript resuelve muchos de los dolores de cabeza comunes en JavaScript. Sus ventajas principales
+                incluyen:</p>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="p-3 bg-dark bg-opacity-20 border border-secondary rounded-3 h-100">
+                    <h5 class="text-light"><i class="bi bi-shield-check text-success me-2"></i>Detección Temprana de
+                      Errores
+                    </h5>
+                    <p class="small text-secondary mb-0">Al realizar tipado estático, la mayoría de los errores comunes
+                      (como intentar llamar a una función no existente o pasar argumentos de tipo incorrecto) se
+                      capturan
+                      durante el desarrollo y no cuando el usuario usa la aplicación.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="p-3 bg-dark bg-opacity-20 border border-secondary rounded-3 h-100">
+                    <h5 class="text-light"><i class="bi bi-lightning-charge-fill text-warning me-2"></i>IntelliSense y
+                      Autocompletado</h5>
+                    <p class="small text-secondary mb-0">Los editores modernos (como VSCode) aprovechan el motor de
+                      tipos
+                      para sugerir nombres de propiedades, métodos de objetos, parámetros y tipos de retorno a medida
+                      que
+                      escribes.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="p-3 bg-dark bg-opacity-20 border border-secondary rounded-3 h-100">
+                    <h5 class="text-light"><i class="bi bi-arrow-repeat text-info me-2"></i>Refactorización Confiable
+                    </h5>
+                    <p class="small text-secondary mb-0">Cambiar el nombre de una propiedad en una interfaz actualizará
+                      automáticamente todas las instancias del proyecto en cuestión de segundos, sin miedo a romper
+                      partes
+                      no rastreadas de tu código.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="p-3 bg-dark bg-opacity-20 border border-secondary rounded-3 h-100">
+                    <h5 class="text-light"><i class="bi bi-file-earmark-code text-primary me-2"></i>Documentación Viva e
+                      Inferencia</h5>
+                    <p class="small text-secondary mb-0">Los tipos actúan como contratos de código legibles por humanos
+                      y
+                      máquinas, eliminando la necesidad de adivinar qué propiedades tiene un objeto devuelto por una
+                      API.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PREGUNTA 3 -->
+          <article class="glass-card question-card p-4" id="q3">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Cómo se instala TypeScript en VSCode?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>
+                Visual Studio Code tiene soporte preinstalado y de alta calidad para analizar código de TypeScript, pero
+                para <strong>compilar</strong> tu código, necesitas tener instalado el motor de TypeScript en tu máquina
+                mediante <strong>Node.js</strong> y <strong>npm</strong>.
+              </p>
+              <p>Sigue estos sencillos pasos:</p>
+              <ol>
+                <li>Instala <a href="https://nodejs.org/" target="_blank">Node.js</a> si no lo tienes en tu sistema
+                  (esto
+                  incluye <strong>npm</strong> automáticamente).</li>
+                <li>Abre tu terminal en VSCode (Ctrl + Ñ o `Ctrl + ~`).</li>
+                <li>Instala el compilador de TypeScript de manera global ejecutando el siguiente comando:</li>
+              </ol>
+
+              <div class="code-container">
+                <pre class="prism-code"><code class="language-bash">npm install -g typescript</code></pre>
+              </div>
+
+              <p class="mt-3">Para verificar que se instaló correctamente, ejecuta:</p>
+
+              <div class="code-container">
+                <pre class="prism-code"><code class="language-bash">tsc -v</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- PREGUNTA 4 -->
+          <article class="glass-card question-card p-4" id="q4">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Cómo se compila un archivo TypeScript para convertirlo a JavaScript?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>
+                La compilación o transpila se realiza usando el comando de consola <code>tsc</code> (TypeScript
+                Compiler).
+                Hay varios métodos según tu flujo de trabajo:
+              </p>
+
+              <h5 class="text-light mt-3">Método 1: Compilación de un único archivo</h5>
+              <p>Para compilar un archivo individual llamado <code>index.ts</code>:</p>
+              <div class="code-container mb-3">
+                <pre class="prism-code"><code class="language-bash">tsc index.ts</code></pre>
+              </div>
+              <p>Esto leerá el archivo y generará un archivo llamado <code>index.js</code> en la misma carpeta.</p>
+
+              <h5 class="text-light mt-3">Método 2: Modo observador (Watch Mode)</h5>
+              <p>Para no tener que compilar manualmente cada vez que guardes un cambio, añade la bandera
+                <code>--watch</code> o <code>-w</code>:
+              </p>
+              <div class="code-container mb-3">
+                <pre class="prism-code"><code class="language-bash">tsc index.ts --watch</code></pre>
+              </div>
+
+              <h5 class="text-light mt-3">Método 3: Configuración de Proyecto completo (Recomendado)</h5>
+              <p>Inicializa un archivo de configuración de TypeScript llamado <code>tsconfig.json</code>:</p>
+              <div class="code-container mb-3">
+                <pre class="prism-code"><code class="language-bash">tsc --init</code></pre>
+              </div>
+              <p>Una vez creado el archivo <code>tsconfig.json</code>, puedes compilar todo el proyecto simplemente
+                ejecutando:</p>
+              <div class="code-container mb-3">
+                <pre class="prism-code"><code class="language-bash">tsc</code></pre>
+              </div>
+            </div>
+          </article>
+
+          <!-- PREGUNTA 5 -->
+          <article class="glass-card question-card p-4" id="q5">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Qué extensión de archivo se utiliza para los archivos TypeScript?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>TypeScript utiliza dos extensiones de archivo principales dependiendo del tipo de código que estés
+                escribiendo:</p>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="p-3 bg-dark bg-opacity-20 border border-secondary rounded-3 text-center">
+                    <span class="fs-1 fw-bold text-primary mb-2 d-block">.ts</span>
+                    <h5 class="text-light">Código TypeScript Estándar</h5>
+                    <p class="small text-secondary mb-0">Se utiliza para archivos de código TypeScript puro que
+                      contienen
+                      lógica, variables, clases, interfaces, tipos, funciones, etc. No contienen plantillas JSX.</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="p-3 bg-dark bg-opacity-20 border border-secondary rounded-3 text-center">
+                    <span class="fs-1 fw-bold text-purple mb-2 d-block" style="color: #a855f7;">.tsx</span>
+                    <h5 class="text-light">TypeScript + JSX</h5>
+                    <p class="small text-secondary mb-0">Se utiliza especialmente en frameworks como React o SolidJS.
+                      Permite escribir sintaxis similar a HTML (JSX) dentro de tus archivos de TypeScript con validación
+                      completa de componentes.</p>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-3 text-center text-muted">
+                Adicionalmente, los archivos de definición de tipos globales tienen la extensión <code>.d.ts</code>.
+              </p>
+            </div>
+          </article>
+
+        </section>
+
+        <!-- ==================== CATEGORÍA: TIPADO DE DATOS ==================== -->
+        <section id="cat-types" class="mb-5 category-section">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <h2 class="mb-0 text-light border-bottom border-primary border-3 pb-2">2. Tipado de Datos</h2>
+          </div>
+
+          <!-- PREGUNTA 6 -->
+          <article class="glass-card question-card p-4" id="q6">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Cómo se define un tipo de dato en TypeScript?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>
+                Para definir el tipo de dato de una variable, constante o propiedad, se utiliza una <strong>anotación de
+                  tipo</strong>. Ésta consiste en colocar dos puntos (<code>:</code>) seguido del nombre del tipo
+                después
+                de
+                declarar la variable.
+              </p>
+
+              <!-- TS/JS Toggle Code Block -->
+              <div class="code-container">
+                <div class="code-header">
+                  <div class="code-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div id="code-q6">
+                  <!-- TS CONTENT -->
+                  <div class="tab-content ts">
+                    <pre class="prism-code"><code class="language-typescript">// Tipos de datos primitivos explícitos
+let nombre: string = "Ashly";
+let edad: number = 22;
+let esEstudiante: boolean = true;
+
+// Arreglos
+let habilidades: string[] = ["TypeScript", "Bootstrap", "CSS"];
+let puntuaciones: Array&lt;number&gt; = [95, 88, 100];
+
+// Objetos
+let usuario: { nombre: string; edad: number } = {
+  nombre: "Carlos",
+  edad: 28
+};</code></pre>
+                  </div>
+                  <!-- JS CONTENT -->
+                  <div class="tab-content js d-none">
+                    <pre class="prism-code"><code class="language-javascript">// En JS los tipos desaparecen por completo
+let nombre = "Ashly";
+let edad = 22;
+let esEstudiante = true;
+
+let habilidades = ["TypeScript", "Bootstrap", "CSS"];
+let puntuaciones = [95, 88, 100];
+
+let usuario = {
+  nombre: "Carlos",
+  edad: 28
+};</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PREGUNTA 7 -->
+          <article class="glass-card question-card p-4" id="q7">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Qué son los tipos de unión y cómo se declaran?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>
+                Los <strong>tipos de unión</strong> permiten que una misma variable pueda almacenar valores de
+                diferentes
+                tipos declarados de antemano. Se declaran utilizando el operador de barra vertical o "pipe"
+                (<code>|</code>)
+                como separador entre los tipos válidos.
+              </p>
+              <p>Esto aporta flexibilidad al código cuando un dato puede tener más de una representación válida:</p>
+
+              <div class="code-container">
+                <div class="code-header">
+                  <div class="code-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3">
+                  </div>
+                </div>
+                <div id="code-q7">
+                  <div class="tab-content ts">
+                    <pre class="prism-code"><code class="language-typescript">// El ID puede ser un número (BD) o un string (UUID)
+let identificador: number | string;
+
+identificador = 105;     // Correcto
+identificador = "A-309"; // Correcto
+// identificador = true;  // ERROR de compilación: Boolean no es válido.
+
+// También sirve en arreglos con tipos mixtos
+let datosMixtos: (string | number)[] = ["Código", 404, "Error", 500];</code></pre>
+                  </div>
+                  <div class="tab-content js d-none">
+                    <pre class="prism-code"><code class="language-javascript">// En JS compilado es simplemente asignación dinámica
+let identificador;
+identificador = 105;
+identificador = "A-309";
+
+let datosMixtos = ["Código", 404, "Error", 500];</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PREGUNTA 8 -->
+          <article class="glass-card question-card p-4" id="q8">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Qué es un tipo literal en TypeScript y para qué se utiliza?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>
+                Un <strong>tipo literal</strong> restringe una variable para que adquiera únicamente un valor exacto y
+                preestablecido. Al combinarse con las uniones (<code>|</code>), los tipos literales se vuelven
+                extremadamente potentes para representar un conjunto cerrado de strings, números o booleanos válidos.
+              </p>
+              <p>Se utiliza para evitar que se asignen textos arbitrarios con errores de ortografía o valores no
+                permitidos
+                en configuraciones críticas:</p>
+
+              <div class="code-container">
+                <div class="code-header">
+                  <div class="code-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div id="code-q8">
+                  <div class="tab-content ts">
+                    <pre class="prism-code"><code class="language-typescript">// Tipo literal combinado con unión
+let estadoPedido: "pendiente" | "enviado" | "entregado";
+
+estadoPedido = "pendiente"; // Correcto
+estadoPedido = "enviado";   // Correcto
+// estadoPedido = "cancelado"; // ERROR: "cancelado" no está en el tipo literal
+
+// Literales numéricos
+type Alinear = "izquierda" | "centro" | "derecha";
+type Columnas = 1 | 2 | 3 | 4;</code></pre>
+                  </div>
+                  <div class="tab-content js d-none">
+                    <pre class="prism-code"><code class="language-javascript">let estadoPedido;
+estadoPedido = "pendiente";
+estadoPedido = "enviado";</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PREGUNTA 9 -->
+          <article class="glass-card question-card p-4" id="q9">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Qué son los tipos enumerados (Enums) y cómo se crean?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>
+                Los <strong>Enums (Enumerados)</strong> permiten definir un conjunto de constantes con nombre
+                descriptivo.
+                Por defecto, los Enums asignan valores numéricos autoincrementales a cada miembro (comenzando por 0),
+                aunque
+                también se pueden configurar con valores de tipo cadena de texto.
+              </p>
+              <p>Se crean utilizando la palabra reservada <code>enum</code>:</p>
+
+              <div class="code-container">
+                <div class="code-header">
+                  <div class="code-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div id="code-q9">
+                  <div class="tab-content ts">
+                    <pre class="prism-code"><code class="language-typescript">// Enum Numérico (Autoincremental)
+enum Rol {
+  Invitado,  // 0
+  Usuario,   // 1
+  Admin      // 2
+}
+
+let rolActual: Rol = Rol.Admin; // Devuelve 2
+
+// Enum de Cadenas de Texto (String Enum)
+enum Direccion {
+  Arriba = "UP",
+  Abajo = "DOWN",
+  Izquierda = "LEFT",
+  Derecha = "RIGHT"
+}
+
+let movimiento: Direccion = Direccion.Arriba; // "UP"</code></pre>
+                  </div>
+                  <div class="tab-content js d-none">
+                    <pre class="prism-code"><code class="language-javascript">// En JS, los Enums se compilan como objetos IIFE invertidos
+var Rol;
+(function (Rol) {
+    Rol[Rol["Invitado"] = 0] = "Invitado";
+    Rol[Rol["Usuario"] = 1] = "Usuario";
+    Rol[Rol["Admin"] = 2] = "Admin";
+})(Rol || (Rol = {}));
+
+var Direccion;
+(function (Direccion) {
+    Direccion["Arriba"] = "UP";
+    Direccion["Abajo"] = "DOWN";
+    Direccion["Izquierda"] = "LEFT";
+    Direccion["Derecha"] = "RIGHT";
+})(Direccion || (Direccion = {}));
+
+let rolActual = Rol.Admin;
+let movimiento = Direccion.Arriba;</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PREGUNTA 10 -->
+          <article class="glass-card question-card p-4" id="q10">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Cómo se define un tipo alias y cuándo es útil?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>
+                Un <strong>tipo alias (Type Alias)</strong> te permite crear un nuevo nombre personalizado para
+                referirte
+                a
+                cualquier tipo de dato (uniones, tipos primitivos, tipos complejos, funciones, etc.). Se definen usando
+                la
+                palabra clave <code>type</code>.
+              </p>
+              <p><strong>¿Cuándo es útil?</strong></p>
+              <ul>
+                <li>Para evitar repetir estructuras de objetos largas y complejas.</li>
+                <li>Para dar un significado semántico más claro a tus variables.</li>
+                <li>Para centralizar y reutilizar declaraciones complejas de unión y de intersección de tipos.</li>
+              </ul>
+
+              <div class="code-container">
+                <div class="code-header">
+                  <div class="code-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div id="code-q10">
+                  <div class="tab-content ts">
+                    <pre class="prism-code"><code class="language-typescript">// Definición del Alias para un objeto y un tipo unión
+type ID = string | number;
+
+type Cliente = {
+  readonly id: ID; // readonly impide reasignaciones accidentales
+  nombre: string;
+  correo: string;
+  telefono?: string; // Opcional
+};
+
+// Uso del tipo alias
+const nuevoCliente: Cliente = {
+  id: "cli-9827",
+  nombre: "Valeria",
+  correo: "valeria@correo.com"
+};</code></pre>
+                  </div>
+                  <div class="tab-content js d-none">
+                    <pre class="prism-code"><code class="language-javascript">// Los tipos alias son metadatos puros de TS. Desaparecen al compilar.
+const nuevoCliente = {
+  id: "cli-9827",
+  nombre: "Valeria",
+  correo: "valeria@correo.com"
+};</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </section>
+        <!-- ==================== CATEGORÍA: FUNCIONES ==================== -->
+        <section id="cat-functions" class="mb-5 category-section">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <h2 class="mb-0 text-light border-bottom border-primary border-3 pb-2">3. Funciones</h2>
+          </div>
+
+          <!-- PREGUNTA 11 -->
+          <article class="glass-card question-card p-4" id="q11">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Cómo se definen las funciones con tipos en TypeScript?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>
+                En TypeScript, se tipan tanto los <strong>parámetros recibidos</strong> como el <strong>valor
+                  devuelto</strong> por la función. El tipo de retorno se coloca justo después de los paréntesis de la
+                lista
+                de parámetros.
+              </p>
+
+              <div class="code-container">
+                <div class="code-header">
+                  <div class="code-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div id="code-q11">
+                  <div class="tab-content ts">
+                    <pre class="prism-code"><code class="language-typescript">// Función Declarada tradicional tipada
+function calcularAreaCirculo(radio: number): number {
+  return Math.PI * Math.pow(radio, 2);
+}
+
+// Función Flecha tipada
+const formatearNombre = (nombre: string, apellido: string): string => {
+  return `${apellido}, ${nombre}`;
+};
+
+// Función que no devuelve nada (tipo void)
+function registrarLog(mensaje: string): void {
+  console.log(`[LOG - ${new Date().toISOString()}]: ${mensaje}`);
+}</code></pre>
+                  </div>
+                  <div class="tab-content js d-none">
+                    <pre class="prism-code"><code class="language-javascript">function calcularAreaCirculo(radio) {
+  return Math.PI * Math.pow(radio, 2);
+}
+
+const formatearNombre = (nombre, apellido) => {
+  return `${apellido}, ${nombre}`;
+};
+
+function registrarLog(mensaje) {
+  console.log(`[LOG - ${new Date().toISOString()}]: ${mensaje}`);
+}</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PREGUNTA 12 -->
+          <article class="glass-card question-card p-4" id="q12">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Qué son los parámetros opcionales y los parámetros predeterminados en funciones?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>TypeScript nos provee dos formas de manejar la flexibilidad de parámetros en funciones:</p>
+
+              <h5 class="text-light mt-3">1. Parámetros Opcionales</h5>
+              <p>
+                Permiten que un argumento no sea obligatorio al invocar la función. Se definen añadiendo un signo de
+                interrogación (<code>?</code>) al final del nombre del parámetro.
+                <em>Nota: Los parámetros opcionales deben colocarse siempre al final de la lista de parámetros.</em>
+              </p>
+
+              <h5 class="text-light mt-3">2. Parámetros Predeterminados (Por Defecto)</h5>
+              <p>
+                Establecen un valor de inicialización si el invocador no pasa dicho parámetro, o pasa
+                <code>undefined</code>. No requieren el signo de interrogación.
+              </p>
+
+              <div class="code-container">
+                <div class="code-header">
+                  <div class="code-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div id="code-q12">
+                  <div class="tab-content ts">
+                    <pre class="prism-code"><code class="language-typescript">// 'saludo' es un parámetro predeterminado ("Hola")
+// 'titulo' es un parámetro opcional (?)
+function enviarMensaje(nombre: string, saludo: string = "Hola", titulo?: string): string {
+  if (titulo) {
+    return `${saludo}, ${titulo} ${nombre}!`;
+  }
+  return `${saludo}, ${nombre}!`;
+}
+
+// Invocaciones válidas
+enviarMensaje("Ashly");                      // "Hola, Ashly!"
+enviarMensaje("Luis", "Buenas tardes");      // "Buenas tardes, Luis!"
+enviarMensaje("Sofía", "Bienvenida", "Dra."); // "Bienvenida, Dra. Sofía!"</code></pre>
+                  </div>
+                  <div class="tab-content js d-none">
+                    <pre class="prism-code"><code class="language-javascript">function enviarMensaje(nombre, saludo = "Hola", titulo) {
+  if (titulo) {
+    return `${saludo}, ${titulo} ${nombre}!`;
+  }
+  return `${saludo}, ${nombre}!`;
+}
+
+enviarMensaje("Ashly");
+enviarMensaje("Luis", "Buenas tardes");
+enviarMensaje("Sofía", "Bienvenida", "Dra.");</code></pre>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </section>
+
+        <!-- ==================== CATEGORÍA: MEJORES PRÁCTICAS ==================== -->
+        <section id="cat-best-practices" class="mb-5 category-section">
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <h2 class="mb-0 text-light border-bottom border-primary border-3 pb-2">4. Mejores Prácticas</h2>
+          </div>
+
+          <!-- PREGUNTA 13 -->
+          <article class="glass-card question-card p-4" id="q13">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+              <h3 class="question-title mb-0">
+                <i class="bi bi-patch-question-fill"></i>
+                ¿Cuáles son algunas mejores prácticas para escribir código limpio y mantenible en TypeScript?
+              </h3>
+            </div>
+            <div class="question-body">
+              <p>
+                Escribir código limpio en TypeScript implica no sólo seguir los principios generales de desarrollo (como
+                DRY
+                o SOLID), sino también aprovechar al máximo la seguridad del compilador:
+              </p>
+
+              <div class="bp-card">
+                <h5 class="text-light mb-2"><i class="bi bi-exclamation-triangle-fill text-warning me-2"></i>1. Evita el
+                  tipo <code>any</code></h5>
+                <p class="mb-0">
+                  Usar <code>any</code> anula completamente los beneficios de TypeScript. En su lugar, usa tipos
+                  específicos, interfaces o, si realmente desconoces el tipo de antemano, utiliza <code>unknown</code> y
+                  realiza estrechamiento de tipos (type narrowing).
+                </p>
+              </div>
+
+              <div class="bp-card">
+                <h5 class="text-light mb-2"><i class="bi bi-gear-fill text-info me-2"></i>2. Habilita el modo estricto
+                  (Strict Mode)</h5>
+                <p class="mb-0">
+                  Asegúrate de que <code>"strict": true</code> esté activado en tu archivo <code>tsconfig.json</code>.
+                  Esto
+                  activa un conjunto amplio de comprobaciones de seguridad de tipos, impidiendo asignaciones implícitas
+                  de
+                  <code>any</code>, validaciones rigurosas sobre nulos y no definidos, etc.
+                </p>
+              </div>
+
+              <div class="bp-card">
+                <h5 class="text-light mb-2"><i class="bi bi-magic text-primary me-2"></i>3. Confía en la Inferencia de
+                  Tipos
+                </h5>
+                <p class="mb-0">
+                  No es necesario tipar todo explícitamente si es redundante. TypeScript es muy inteligente deduciendo
+                  tipos:
+                  <code class="d-block mt-1 text-danger">let edad: number = 25; // Redundante</code>
+                  <code class="d-block text-success">let edad = 25; // Limpio (infiere que es number)</code>
+                </p>
+              </div>
+
+              <div class="bp-card">
+                <h5 class="text-light mb-2"><i class="bi bi-card-list text-purple me-2" style="color: #a855f7;"></i>4.
+                  Usa
+                  Interfaces para la estructura de objetos</h5>
+                <p class="mb-0">
+                  Aunque <code>type</code> y <code>interface</code> pueden ser similares, la comunidad recomienda el uso
+                  de
+                  <code>interface</code> para modelar objetos debido a su capacidad de extenderse mediante herencia y su
+                  mejor rendimiento de compilación. Reservando los <code>types</code> para uniones, tuplas y tipos
+                  alias.
+                </p>
+              </div>
+
+              <div class="bp-card">
+                <h5 class="text-light mb-2"><i class="bi bi-lock-fill text-success me-2"></i>5. Haz inmutable lo que no
+                  cambie con <code>readonly</code> y <code>as const</code></h5>
+                <p class="mb-0">
+                  Protege arrays, objetos o constantes impidiendo su modificación accidental en el código.
+                  <code class="d-block mt-1">const configuracion = { api: "https://api.com" } as const;</code>
+                </p>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <!-- CDNs DE JAVASCRIPT -->
+    <!-- Prism JS core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <!-- Prism JS components for TS/JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-typescript.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
